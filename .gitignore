@@ -1,0 +1,68 @@
+# Rust
+rust-core/target/
+**/*.rs.bk
+*.pdb
+
+# C# / .NET
+csharp-api/bin/
+csharp-api/obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.nupkg
+*.swp
+*~
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# C++
+cpp-engine/*.o
+cpp-engine/*.out
+cpp-engine/*.exe
+cpp-engine/forwarder
+*.obj
+*.so
+*.dylib
+*.a
+
+# Node.js / JavaScript
+test-servers/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# IDE and Editor
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment and Configuration
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+appsettings.Production.json
+secrets.json
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/
+out/
